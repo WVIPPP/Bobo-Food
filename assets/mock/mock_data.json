@@ -1,0 +1,139 @@
+{
+  "FastFoods" : [
+     {
+    "brand": "Evos",
+    "name": "Big Lavash",
+    "image" : "https://tse2.mm.bing.net/th/id/OIP.LUYi6fdem_S66t7cZemcpwHaE8?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "price": 26000,
+    "calories": 740,
+    "rating": 4.7,
+    "description": "Mol go‘shtidan tayyorlangan katta lavash, yumshoq non va maxsus Evos sousi bilan."
+  },
+  {
+    "brand": "KFC",
+    "name": "Zinger Burger",
+    "image" : "https://tse3.mm.bing.net/th/id/OIP.NsAQ-0SK3KIrzW8nIjGbcwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "price": 34000,
+    "calories": 780,
+    "rating": 4.8,
+    "description": "Qarsildoq achchiq tovuq go‘shti, mayonez va salat bilan klassik Zinger."
+  },
+  {
+    "brand": "Burger King",
+    "name": "Whopper",
+    "image" : "https://tse4.mm.bing.net/th/id/OIP.41OrBmBI4WGzBrkGyzo4vQHaE8?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "price": 42000,
+    "calories": 670,
+    "rating": 4.6,
+    "description": "Katta olovda qovurilgan gosht kotletasi, pomidor, tuzlangan bodring va Whopper sousi."
+  },
+  {
+    "brand": "Wendy's",
+    "name": "Classic Chicken",
+    "image" : "https://tse3.mm.bing.net/th/id/OIP.U7IxyqJoMSAkTYafXhmG7AHaFa?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "price": 33000,
+    "calories": 650,
+    "rating": 4.5,
+    "description": "Marinadlangan tovuq filesi, yumshoq bulochka va maxsus ranch sousi."
+  },
+  {
+    "brand": "OqTepa",
+    "name": "Donar Lavash",
+    "image" : "https://eda.yandex/images/3208959/c8ffe45cf98ee9651b4096ab5d718202-1100x825.jpg",
+    "price": 23000,
+    "calories": 720,
+    "rating": 4.4,
+    "description": "Haqiqiy turkcha donar go‘shti, qarsildoq kartoshka va oregano sousi bilan."
+  },
+  {
+    "brand": "Loook",
+    "name": "Double Burger",
+    "image" : "https://tse3.mm.bing.net/th/id/OIP.9CFNG9BH1nyRE-i11BC3VAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "price": 27000,
+    "calories": 810,
+    "rating": 4.3,
+    "description": "Ikki qavatli mol go‘shti, ko‘p pishloq va maxsus Loook burger sousi."
+  },
+  {
+    "brand": "Evos",
+    "name": "Mini Lavash",
+    "image" : "https://tse1.mm.bing.net/th/id/OIP.KVfEFgB3sKP93IoBe-krlgHaE8?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "price": 20000,
+    "calories": 540,
+    "rating": 4.5,
+    "description": "Kichik, qulay lavash — fast lunch uchun ideal variant."
+  },
+  {
+    "brand": "KFC",
+    "name": "Twister",
+    "image" : "https://th.bing.com/th/id/OIP.8v1Uo_Py2xblaGwWuZz-ZQHaHa?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "price": 31000,
+    "calories": 690,
+    "rating": 4.7,
+    "description": "Tenders to‘vuq go‘shti, pomidor, pishloq va maxsus sous bilan o‘ralgan rolik."
+  },
+  {
+    "brand": "Burger King",
+    "name": "Chicken Royale",
+    "image" : "https://th.bing.com/th/id/R.0901375ee466a2dbdfbb030d6702fceb?rik=u%2bLxxU%2f6Ezx00w&pid=ImgRaw&r=0",
+    "price": 36000,
+    "calories": 600,
+    "rating": 4.5,
+    "description": "Uzun tovuq kotletasi, mayonez va yangi salat barglari bilan."
+  },
+  {
+    "brand": "Wendy's",
+    "name": "Baconator",
+    "image" : "https://tse1.mm.bing.net/th/id/OIP.FIV7749G9tus3JHFZW0XfQHaI1?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "price": 45000,
+    "calories": 960,
+    "rating": 4.7,
+    "description": "Ikki gosht kotletasi, ikki qavat pishloq va qarsildoq bekon kombinatsiyasi."
+  },
+  {
+    "brand": "OqTepa",
+    "name": "Shaurma Max",
+    "image" : "https://tse3.mm.bing.net/th/id/OIP.27oJ5jp48pccfMinC_yYGAHaFj?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "price": 24000,
+    "calories": 700,
+    "rating": 4.2,
+    "description": "Katta shaurma — to‘yimli go‘sht, kartoshka va kremli sous."
+  },
+  {
+    "brand": "Loook",
+    "name": "Cheese Box",
+    "image" : "https://tse4.mm.bing.net/th/id/OIP.apTqSoCQaOr1LeeXLI_QbQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "price": 18000,
+    "calories": 560,
+    "rating": 4.1,
+    "description": "Pishloqli sticks va fries — pishloq ixlosmandlari uchun ideal set."
+  },
+  {
+    "brand": "Burger King",
+    "name": "Fish Burger",
+    "image" : "https://th.bing.com/th/id/R.13e1ff9e0161f9659c14819078bbde99?rik=wVuoSMsSqaQrhQ&pid=ImgRaw&r=0",
+    "price": 28000,
+    "calories": 520,
+    "rating": 4.2,
+    "description": "Yengil baliqli kotleta, tartar sousi va yangi salat barglari."
+  },
+  {
+    "brand": "KFC",
+    "name": "Hot Wings (6pcs)",
+    "image" : "https://tse3.mm.bing.net/th/id/OIP.HEs_ZerQuDTzM8EWjt6odQHaFj?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "price": 29000,
+    "calories": 620,
+    "rating": 4.6,
+    "description": "Achchiq, qarsildoq tovuq qanotchalari — mashhur KFC klassikasi."
+  },
+  {
+    "brand": "Loook",
+    "name": "Hot Dog Premium",
+    "image" : "https://tse4.mm.bing.net/th/id/OIP.3xmcIZIUlr0KSH4hJdLVSQHaHv?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "price": 16000,
+    "calories": 480,
+    "rating": 4.0,
+    "description": "Premium sosiska, karam, ketchup va mustard bilan tayyorlangan yengil hotdog."
+  }
+  ]
+}
